@@ -17,8 +17,11 @@ Fazer download do repositório.
 Manter a pasta com os CSVs em formato .zip.
 Colocar o .zip na mesma pasta que o notebook.
 Abrir o notebook e correr as células por ordem.
+
 projeto/
+
 ├── notebook.ipynb
+
 └── csvs.zip
 
 Relatório
