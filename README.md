@@ -22,7 +22,11 @@ projeto/
 
 ├── notebook.ipynb
 
-└── csvs.zip
+└── csv.zip
+
+└── Relatorio.pdf
+
+└── Planeamento.pdf
 
 Relatório
 
