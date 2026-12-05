@@ -1,4 +1,4 @@
-Over 2.5: Neural Networks vs. the Bookmakers
+Over 2.5 vs the Bookmakers
 
 Previsão de jogos de futebol com 3 ou mais golos (Over 2.5) com redes neuronais (MLP e LSTM), comparada com as odds do mercado, regressão logística e gradient boosting.
 
