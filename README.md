@@ -34,4 +34,4 @@ O relatório completo está em Relatório.pdf.
 
 Nota
 
-Foi usado o Claude como auxílio no código. Contribuição: 50% de cada autor.
+Foi usado o Claude como auxílio no código, revisão do relatório e referências. Contribuição: 50% de cada autor.
