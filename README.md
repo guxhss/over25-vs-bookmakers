@@ -2,7 +2,7 @@ Over 2.5 vs the Bookmakers
 
 Previsão de jogos de futebol com 3 ou mais golos (Over 2.5) com redes neuronais (MLP e LSTM), comparada com as odds do mercado, regressão logística e gradient boosting.
 
-Autores: Alexandre Sousa (a22405223) e Gustavo Araújo (a22405551)
+Autores: Alexandre Sousa e Gustavo Araújo
 
 O que o projeto faz
 Usa dados de 9 campeonatos europeus (20 692 jogos) de football-data.co.uk.
